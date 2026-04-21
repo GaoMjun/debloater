@@ -1,0 +1,145 @@
+{
+  "active_plan": "/Users/mannix/repos/debloater/.sisyphus/plans/kernelsu-module.md",
+  "started_at": "2026-04-20T08:48:17.342Z",
+  "session_ids": [
+    "ses_255ec82adffe0rVf5Lxb7kGWyP",
+    "ses_251cf7a34ffeS1fDZ9fviRUp3U",
+    "ses_251cf7a34ffeS1fDZ9fviRUp3U",
+    "ses_251621f79ffeS13cwdmubwT3jJ"
+  ],
+  "session_origins": {
+    "ses_255ec82adffe0rVf5Lxb7kGWyP": "direct",
+    "ses_251cf7a34ffeS1fDZ9fviRUp3U": "direct",
+    "ses_251621f79ffeS13cwdmubwT3jJ": "direct"
+  },
+  "plan_name": "kernelsu-module",
+  "agent": "atlas",
+  "task_sessions": {
+    "todo:2": {
+      "task_key": "todo:2",
+      "task_label": "2",
+      "task_title": "Directory Structure and Permissions",
+      "session_id": "ses_255eaf519ffeLv5zk3WLCWtRYV",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-04-20T08:50:10.299Z"
+    },
+    "todo:3": {
+      "task_key": "todo:3",
+      "task_label": "3",
+      "task_title": "Basic Install/Uninstall Logic",
+      "session_id": "ses_255ea5c84ffeFC8TxsAKRH8SuR",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-04-20T08:50:50.377Z"
+    },
+    "todo:4": {
+      "task_key": "todo:4",
+      "task_label": "4",
+      "task_title": "tmpfs Mount/Unmount Script (debloater-mount)",
+      "session_id": "ses_255e9e106ffeyvWEJLU4kpFzIf",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-04-20T08:51:42.049Z"
+    },
+    "todo:5": {
+      "task_key": "todo:5",
+      "task_label": "5",
+      "task_title": "System App Discovery Utility",
+      "session_id": "ses_255e8d27fffewLjG46XZYTLx8o",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-04-20T08:52:33.240Z"
+    },
+    "todo:6": {
+      "task_key": "todo:6",
+      "task_label": "6",
+      "task_title": "Boot Timing and Race Condition Handling",
+      "session_id": "ses_255e83663ffegiWtUSwQrz7Qk8",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-04-20T08:53:29.266Z"
+    },
+    "todo:7": {
+      "task_key": "todo:7",
+      "task_label": "7",
+      "task_title": "Config System (config.json Schema and Manager)",
+      "session_id": "ses_255e78453ffeVcUKSN3GQIdnTd",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-04-20T08:55:22.051Z"
+    },
+    "todo:8": {
+      "task_key": "todo:8",
+      "task_label": "8",
+      "task_title": "Config Persistence Across Reboots",
+      "session_id": "ses_255e5ad87ffeM7ArNAPuvAmUVE",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-04-20T08:56:27.408Z"
+    },
+    "todo:9": {
+      "task_key": "todo:9",
+      "task_label": "9",
+      "task_title": "CLI Command-Line Tool (bin/debloater)",
+      "session_id": "ses_255e4cc34ffe9nx6fBV2c6KXdc",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-04-20T09:00:46.891Z"
+    },
+    "todo:10": {
+      "task_key": "todo:10",
+      "task_label": "10",
+      "task_title": "Webroot Structure and HTML/CSS",
+      "session_id": "ses_255e03a7affeh9l12FZNm2siCc",
+      "agent": "Sisyphus-Junior",
+      "category": "visual-engineering",
+      "updated_at": "2026-04-20T09:03:02.676Z"
+    },
+    "todo:11": {
+      "task_key": "todo:11",
+      "task_label": "11",
+      "task_title": "JavaScript Logic for App Management (Using KernelSU API)",
+      "session_id": "ses_255de8811ffeomlJLO1cw4CqdT",
+      "agent": "Sisyphus-Junior",
+      "category": "visual-engineering",
+      "updated_at": "2026-04-20T09:06:40.350Z"
+    },
+    "todo:12": {
+      "task_key": "todo:12",
+      "task_label": "12",
+      "task_title": "Web UI Integration with KernelSU (REMOVED - Using KernelSU WebView)",
+      "session_id": "ses_255db4036ffe9d5id6Hfc8FTV4",
+      "agent": "Sisyphus-Junior",
+      "category": "visual-engineering",
+      "updated_at": "2026-04-20T09:07:34.695Z"
+    },
+    "todo:13": {
+      "task_key": "todo:13",
+      "task_label": "13",
+      "task_title": "Module Integration and Testing",
+      "session_id": "ses_255da592effenAwDCnTWO9HGob",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-04-20T09:13:55.087Z"
+    },
+    "todo:14": {
+      "task_key": "todo:14",
+      "task_label": "14",
+      "task_title": "Documentation (README.md)",
+      "session_id": "ses_255d37bd5ffekz8NMjycmmyJu6",
+      "agent": "Sisyphus-Junior",
+      "category": "writing",
+      "updated_at": "2026-04-20T09:16:19.789Z"
+    },
+    "todo:15": {
+      "task_key": "todo:15",
+      "task_label": "15",
+      "task_title": "Build and Packaging Script",
+      "session_id": "ses_255d2666dffespu7m0YpKktP1r",
+      "agent": "Sisyphus-Junior",
+      "category": "quick",
+      "updated_at": "2026-04-20T09:18:13.971Z"
+    }
+  }
+}
