@@ -1,9 +1,11 @@
 import { exec } from './kernelsu.js';
+import { saveDisabledList } from './persistence.js';
 
 const state = {
     apps: [],
     filteredApps: [],
-    isLoading: false
+    isLoading: false,
+    disabledList: []
 };
 
 const elements = {
@@ -102,11 +104,15 @@ async function toggleApp(app) {
         if (app.mounted) {
             await execKernelSU(`umount "${mountPath}"`);
             app.mounted = false;
+            state.disabledList = state.disabledList.filter(p => p !== mountPath);
         } else {
             await execKernelSU(`mount -t tmpfs tmpfs "${mountPath}"`);
             app.mounted = true;
+            state.disabledList.push(mountPath);
         }
 
+        await saveDisabledList(state.disabledList);
+        
         updateAppCardStatus(app);
     } catch (error) {
         console.error('Toggle failed:', error);
@@ -196,10 +202,13 @@ function escapeHtml(text) {
     return div.innerHTML;
 }
 
-function init() {
+async function init() {
     elements.searchInput.addEventListener('input', renderAppList);
-    fetchAppList();
+    
+    await fetchAppList();
 }
+
+
 
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);

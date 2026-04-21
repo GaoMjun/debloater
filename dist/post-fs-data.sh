@@ -1,18 +1,19 @@
 #!/system/bin/sh
 
-set -e
-
-DISABLED_LIST="/data/adb/debloater/disabled.list"
+DISABLED_LIST="/data/adb/modules/debloater/disabled.list"
 
 [ -f "$DISABLED_LIST" ] || exit 0
 
-while IFS= read -r path; do
+while IFS= read -r path || [ -n "$path" ]; do
     [ -z "$path" ] && continue
     [ -d "$path" ] || continue
     
-    mountpoint -q "$path" 2>/dev/null && umount "$path" 2>/dev/null || true
+    # 如果已挂载则先卸载
+    if mountpoint -q "$path" 2>/dev/null; then
+        umount "$path" 2>/dev/null || true
+    fi
     
-    rm -rf "$path"/* 2>/dev/null || true
+    # 挂载空 tmpfs 覆盖
     mount -t tmpfs tmpfs "$path" 2>/dev/null || true
 done < "$DISABLED_LIST"
 
